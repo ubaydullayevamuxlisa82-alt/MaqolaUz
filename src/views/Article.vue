@@ -17,13 +17,13 @@
       <div class="d-flex gap-2 mt-4">
         <router-link :to="'/edit/' + article.id" class="btn btn-warning">Edit</router-link>
         <button @click="remove" class="btn btn-danger">Delete</button>
-        <router-link to="/" class="btn btn-secondary">Orqaga</router-link>
+        <router-link to="/home" class="btn btn-secondary">Orqaga</router-link>
       </div>
     </div>
 
     <div v-else class="text-center py-5">
       <p class="fs-5" style="color:#5D3A00;">Maqola topilmadi.</p>
-      <router-link to="/" class="btn btn-secondary mt-2">Bosh sahifaga qaytish</router-link>
+      <router-link to="/home" class="btn btn-secondary mt-2">Bosh sahifaga qaytish</router-link>
     </div>
   </div>
 </template>
@@ -60,7 +60,7 @@ function remove() {
 
   const ok = deleteArticleById(article.value.id);
   if (ok) {
-    router.push("/");
+    router.push("/home");
   } else {
     alert("Maqola topilmadi.");
   }

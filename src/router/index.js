@@ -6,7 +6,8 @@ import Article from '../views/Article.vue'
 import Edit from '../views/Edit.vue'
 
 const routes = [
-  { path: '/', name: 'home', component: Home },
+  { path: '/', redirect: '/login' },
+  { path: '/home', name: 'home', component: Home },
   { path: '/login', name: 'login', component: Login },
   { path: '/register', name: 'register', component: Register },
   { path: '/article/:id', name: 'article', component: Article },

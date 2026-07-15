@@ -40,7 +40,7 @@ function handleLogin() {
   try {
     userStore.login({ email: email.value, password: password.value });
     sessionStorage.setItem("loggedIn", "true");
-    router.push("/");
+    router.push("/home");
   } catch (e) {
     error.value = e.message;
   }
