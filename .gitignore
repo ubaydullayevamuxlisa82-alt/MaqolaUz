@@ -1,0 +1,20 @@
+# Loyihaga tegishli bo'lmagan, avtomatik yaratiladigan papkalar
+node_modules
+dist
+dist-ssr
+*.local
+
+# IDE sozlamalari
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# OS fayllari
+.DS_Store
+Thumbs.db
+
+# Log fayllar
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*

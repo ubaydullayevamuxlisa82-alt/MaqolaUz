@@ -1,0 +1,11 @@
+/* Umumiy global stillar. Bu fayl main.js orqali ulanadi.
+   Sahifalarga xos stillar har bir .vue faylning <style scoped> ichida qoladi. */
+
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+}
+
+a {
+  text-decoration: none;
+}
